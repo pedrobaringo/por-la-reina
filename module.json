@@ -1,0 +1,66 @@
+{
+  "id": "por-la-reina",
+  "title": "Por la Reina",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "monks-active-tiles",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "tokenmagic",
+        "type": "module"
+      },
+      {
+        "id": "XCard",
+        "type": "module"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Pedro Baringo"
+    }
+  ],
+  "packs": [
+    {
+      "name": "macros-por-la-reina",
+      "label": "Macros: Por la Reina",
+      "path": "packs/macros-por-la-reina",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "escenas-por-la-reina",
+      "label": "Escenas: Por la Reina",
+      "path": "packs/escenas-por-la-reina",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "baraja-por-la-reina",
+      "label": "Baraja: Por la Reina",
+      "path": "packs/baraja-por-la-reina",
+      "type": "Cards",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/pedrobaringo/por-la-reina",
+  "manifest": "https://github.com/pedrobaringo/por-la-reina/releases/latest/download/module.json",
+  "download": "https://github.com/pedrobaringo/por-la-reina/releases/download/1.0.0/por-la-reina.zip"
+}
