@@ -1,8 +1,8 @@
-2026/12/06-15:44:56.800 23c8 Recovering log #75
-2026/12/06-15:44:56.805 23c8 Delete type=0 #75
-2026/12/06-15:44:56.805 23c8 Delete type=3 #73
-2026/12/06-17:42:17.289 4bc0 Level-0 table #80: started
-2026/12/06-17:42:17.289 4bc0 Level-0 table #80: 0 bytes OK
-2026/12/06-17:42:17.291 4bc0 Delete type=0 #78
-2026/12/06-17:42:17.291 4bc0 Manual compaction at level-0 from '!scenes!DJlGYxmIvxgPbVy4' @ 72057594037927935 : 1 .. '!scenes.tiles!l5wzo5LriWqgqYgK.yn8X5SiNh2wQRxpD' @ 0 : 0; will stop at (end)
-2026/12/06-17:42:17.291 4bc0 Manual compaction at level-1 from '!scenes!DJlGYxmIvxgPbVy4' @ 72057594037927935 : 1 .. '!scenes.tiles!l5wzo5LriWqgqYgK.yn8X5SiNh2wQRxpD' @ 0 : 0; will stop at (end)
+2026/12/08-13:11:49.900 f08 Recovering log #97
+2026/12/08-13:11:49.915 f08 Delete type=0 #97
+2026/12/08-13:11:49.915 f08 Delete type=3 #94
+2026/12/08-13:20:36.469 44e8 Level-0 table #104: started
+2026/12/08-13:20:36.469 44e8 Level-0 table #104: 0 bytes OK
+2026/12/08-13:20:36.473 44e8 Delete type=0 #102
+2026/12/08-13:20:36.473 44e8 Manual compaction at level-0 from '!scenes!DJlGYxmIvxgPbVy4' @ 72057594037927935 : 1 .. '!scenes.tiles!DJlGYxmIvxgPbVy4.y3PxigUWIxbl3t0y' @ 0 : 0; will stop at (end)
+2026/12/08-13:20:36.473 44e8 Manual compaction at level-1 from '!scenes!DJlGYxmIvxgPbVy4' @ 72057594037927935 : 1 .. '!scenes.tiles!DJlGYxmIvxgPbVy4.y3PxigUWIxbl3t0y' @ 0 : 0; will stop at (end)
